@@ -1,0 +1,26 @@
+<div class="shell">
+  <header>
+    <h1>AI Tellecaller Executive</h1>
+    <div class="header-right">
+      <input
+        class="name-input"
+        type="text"
+        placeholder="Your name (optional)"
+        [ngModel]="userName()"
+        (ngModelChange)="onNameInput($event)"
+        autocomplete="off" />
+      <div class="mode-switch">
+        <button [class.active]="mode() === 'chat'" (click)="setMode('chat')">Chat</button>
+        <button [class.active]="mode() === 'voice'" (click)="setMode('voice')">Voice</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    @if (mode() === 'chat') {
+      <app-chat-panel />
+    } @else {
+      <app-voice-panel [userName]="userName()" />
+    }
+  </main>
+</div>

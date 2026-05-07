@@ -1,0 +1,39 @@
+# Visual Studio / Rider
+.vs/
+.idea/
+*.user
+*.suo
+
+# .NET build outputs
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+*.pdb
+
+# Node / Angular
+node_modules/
+dist/
+.angular/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Editors
+.vscode/
+*.swp
+
+# Python (if running scripts locally)
+__pycache__/
+*.pyc
+
+# Logs / temp
+*.log
+*.tmp
+
+# Claude Code
+.claude/

@@ -1,0 +1,15 @@
+@host = http://localhost:5211
+
+### Health
+GET {{host}}/api/chat/health
+
+### Chat
+POST {{host}}/api/chat
+Content-Type: application/json
+
+{
+  "messages": [
+    { "role": "system", "content": "You are a helpful AI tellecaller executive." },
+    { "role": "user", "content": "Hello, who are you?" }
+  ]
+}
